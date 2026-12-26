@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// Codex Starlight. Node 18+, no network or installed dependencies.
+// Codex Year in Review. Node 18+, no network or installed dependencies.
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
@@ -9,7 +9,7 @@ const {createHash} = require('node:crypto');
 const {createZstdDecompress} = require('node:zlib');
 const YEAR = 2026;
 const RATES = {"gpt-5.2": [1.75, 0.175, 14], "gpt-5.4": [2.5, 0.25, 15], "gpt-5.5": [5, 0.5, 30], "gpt-5.6-sol": [5, 0.5, 30], "gpt-5.6-terra": [2, 0.2, 12], "gpt-5.6-luna": [0.2, 0.02, 1.2], "gpt-6-sol": [2, 0.2, 10], "gpt-6-astra": [10, 1, 50], "gpt-6.1-terra": [1, 0.05, 5], "gpt-6.1-sol": [2, 0.1, 10], "gpt-6.2-sol": [2, 0.1, 10], "gpt-6.2-astra": [8, 0.4, 40], "gpt-6.3-astra": [8, 0.4, 40]};
-const TEMPLATE_HASH = '3e9820c88edf8a951e63d68600feaf8e0908c8a2d1f47f63b3ea648736ad86fd';
+const TEMPLATE_HASH = 'c32d76e03efd61131f7b944a9be60ef2524fa505c0942a61f39f38bfb86e64a3';
 
 function template(){
   const file=path.join(__dirname,'index.html');
@@ -81,7 +81,7 @@ function openStream(file){
 
 function outputFolder(){
   for(let i=1;;i++){
-    const dir='codex-starlight-'+YEAR+(i===1?'':'-'+i);
+    const dir='codex-year-in-review-'+YEAR+(i===1?'':'-'+i);
     try{fs.mkdirSync(dir,{mode:0o700});return dir}
     catch(error){if(error.code!=='EEXIST')throw error}
   }

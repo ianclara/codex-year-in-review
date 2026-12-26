@@ -1,20 +1,27 @@
-# Codex 2026 年度星光报告
+# Codex Year in Review
 
-[✨ 先看一份真实年报](https://codex-starlight-2026.madacascaye.chatgpt.site/) · [下载生成器 ZIP](https://github.com/ianclara/codex-starlight/archive/refs/heads/main.zip)
+**2026 年度星光报告** · [✨ 打开互动演示](https://codex-starlight-2026.madacascaye.chatgpt.site/) · [下载生成器 ZIP](https://github.com/ianclara/codex-year-in-review/archive/refs/heads/main.zip)
 
 今年哪天回车键最忙？有多少个凌晨，你还在和 Codex 聊天？点开星光日历，看看自己点亮了多少颗星。
+
+<p align="center">
+  <a href="images/cover.jpg"><img src="images/cover.jpg" width="24%" alt="打开 2026 年度星光报告"></a>
+  <a href="images/galaxy.jpg"><img src="images/galaxy.jpg" width="24%" alt="959 段对话汇成银河"></a>
+  <a href="images/midnight.jpg"><img src="images/midnight.jpg" width="24%" alt="49 个凌晨，月亮也来旁听了"></a>
+  <a href="images/calendar.jpg"><img src="images/calendar.jpg" width="24%" alt="星光日历中最忙的一天，发出了 443 条消息"></a>
+</p>
 
 ## 把这句话发给 Codex
 
 在平时使用 Codex 的电脑上，打开本地 Codex，把下面这行复制进去。
 
 ```text
-https://github.com/ianclara/codex-starlight 帮我生成年度报告
+https://github.com/ianclara/codex-year-in-review 帮我生成年度报告
 ```
 
 Codex 可以在本机运行生成器，自动找出普通会话和归档。你不用找文件夹，也不用提供 API Key。如果系统要求授权，请确认读取的是自己的 Codex 会话目录。
 
-你会得到两个可以用浏览器打开的文件。
+你会得到两个 HTML 文件。用浏览器打开，点 **打开年度报告**，就能跟着小星星漫游。
 
 | 文件 | 给谁看 |
 | --- | --- |
@@ -33,14 +40,14 @@ node generate.cjs
 
 - 需要 Node.js 18 或更高版本。无需 npm 安装、登录或启动服务器。用量较大时，等到终端列出两个文件再打开。
 - 脚本先找 `CODEX_HOME`，默认使用当前用户的 `~/.codex`。只在 `sessions` 和 `archived_sessions` 中查找会话日志，兼容普通和 Zstandard 压缩文件。不要将原始日志贴进对话。
-- 输出到 `codex-starlight-2026/`。再次运行会自动换用新目录，保留上一次的结果。请把两个 HTML 的本地链接返回给用户，注明哪份可以分享。不要把生成结果提交到仓库。
+- 输出到 `codex-year-in-review-2026/`。再次运行会自动换用新目录，保留上一次的结果。请把两个 HTML 的本地链接返回给用户，注明哪份可以分享。不要把生成结果提交到仓库。
 - 云端任务和远程环境通常看不到电脑上的会话。请在存有记录的电脑上运行。如果无法运行 Node.js，可以使用下面的浏览器方式。
 
 ## 也可以直接用浏览器生成
 
-1. 在用过 Codex 的电脑上，下载这个仓库的 ZIP，解压后用 Chrome 或 Edge 打开 `index.html`。也可以从上面的演示进入，滑到最后一页。
+1. 在用过 Codex 的电脑上，下载这个仓库的 ZIP，解压后用 Chrome 或 Edge 打开 `index.html`。也可以点开上面的互动演示，点击 **打开年度报告**，滑到最后一页。
 2. 点击 **生成我的年度报告**，在「会话记录」旁点 **选择文件夹**，选中 `sessions`。如果还想统计已归档的会话，再点「已归档」旁的 **添加**，选择 `archived_sessions`。
-3. 点击 **生成 2026 年报**。文件多时需要等一会儿，关闭弹窗可以取消。生成后上滑或按方向键翻页，点日历里的星星看当天的消息、轮次和项目数。
+3. 点击 **生成 2026 年报**。生成后点 **打开年度报告**，上滑或按方向键翻页。点日历里的星星，可以看当天的消息、轮次和项目数。
 4. 想留住结果，点右上角的分享按钮，保存互动网页或长图。刷新页面会回到原来的入口。
 
 ## 文件夹在哪里？
