@@ -1,6 +1,6 @@
 # Codex Year in Review
 
-**2026 年度星光报告** · [✨ 打开互动演示](https://codex-starlight-2026.madacascaye.chatgpt.site/) · [下载生成器 ZIP](https://github.com/ianclara/codex-year-in-review/archive/refs/heads/main.zip)
+**2026 年度星光报告** · [互动演示](https://codex-starlight-2026.madacascaye.chatgpt.site/) · [下载 ZIP](https://github.com/ianclara/codex-year-in-review/archive/refs/heads/main.zip)
 
 今年哪天回车键最忙？有多少个凌晨，你还在和 Codex 聊天？点开星光日历，看看自己点亮了多少颗星。
 
@@ -13,7 +13,7 @@
 
 ## 把这句话发给 Codex
 
-在平时使用 Codex 的电脑上，打开本地 Codex，把下面这行复制进去。
+在平时使用 Codex 的电脑上，把下面这行发给它。也可以在互动演示最后一页点 **生成我的年度报告**，复制同一条指令。
 
 ```text
 https://github.com/ianclara/codex-year-in-review 帮我生成年度报告
@@ -43,9 +43,9 @@ node generate.cjs
 - 输出到 `codex-year-in-review-2026/`。再次运行会自动换用新目录，保留上一次的结果。请把两个 HTML 的本地链接返回给用户，注明哪份可以分享。不要把生成结果提交到仓库。
 - 云端任务和远程环境通常看不到电脑上的会话。请在存有记录的电脑上运行。如果无法运行 Node.js，可以使用下面的浏览器方式。
 
-## 也可以直接用浏览器生成
+## 也可以下载后离线生成
 
-1. 在用过 Codex 的电脑上，下载这个仓库的 ZIP，解压后用 Chrome 或 Edge 打开 `index.html`。也可以点开上面的互动演示，点击 **打开年度报告**，滑到最后一页。
+1. 在用过 Codex 的电脑上，下载这个仓库的 ZIP，解压后用 Chrome 或 Edge 打开 `index.html`。在线演示不读取你的文件。
 2. 点击 **生成我的年度报告**，在「会话记录」旁点 **选择文件夹**，选中 `sessions`。如果还想统计已归档的会话，再点「已归档」旁的 **添加**，选择 `archived_sessions`。
 3. 点击 **生成 2026 年报**。生成后点 **打开年度报告**，上滑或按方向键翻页。点日历里的星星，可以看当天的消息、轮次和项目数。
 4. 想留住结果，点右上角的分享按钮，保存互动网页或长图。刷新页面会回到原来的入口。
